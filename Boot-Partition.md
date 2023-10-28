@@ -15,4 +15,6 @@ Use device-tree-compiler (on apt) to get the DTS files (Device Tree Source)
 
 ```
 dtc 01_dtbdump_Qualcomm_Technologies,_Inc._MSM_8916_MTP.dtb > 01.dts
+dtc 02_dtbdump_Qualcomm_Technologies,_Inc._MSM_8916_512MB_MTP.dtb > 02.dts
+diff 01.dts 02.dts
 ```
